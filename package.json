@@ -1,0 +1,9 @@
+{
+  "name": "stress-release",
+  "version": "1.0.0",
+  "description": "ストレス放流 - App #75 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
